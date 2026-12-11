@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #120f0d;
+    color: #ede6dc;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-dial {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brushed dark anodized aluminum texture */
+.chassis-metal {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #2d2823 0%, #211d19 48%, #181512 100%);
+}
+
+/* Warm satin silver-champagne faceplate option */
+.chassis-silver {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.018) 0px,
+      rgba(0, 0, 0, 0.018) 1px,
+      transparent 1px,
+      transparent 2px
+    ),
+    linear-gradient(180deg, #d7d0c5 0%, #bfb6a8 52%, #a89f91 100%);
+}
+
+/* Walnut wood cabinet grain */
+.walnut-cabinet {
+  background:
+    repeating-linear-gradient(
+      92deg,
+      rgba(20, 10, 4, 0.16) 0px,
+      rgba(20, 10, 4, 0.16) 2px,
+      transparent 2px,
+      transparent 9px
+    ),
+    repeating-linear-gradient(
+      88deg,
+      rgba(120, 68, 32, 0.12) 0px,
+      rgba(120, 68, 32, 0.12) 4px,
+      transparent 4px,
+      transparent 17px
+    ),
+    linear-gradient(135deg, #4b2b16 0%, #361d0e 45%, #271409 100%);
+}
+
+/* Acoustic speaker weave grille */
+.speaker-grille {
+  background-color: #16120f;
+  background-image:
+    radial-gradient(#090705 1.35px, transparent 1.35px),
+    radial-gradient(#26201a 1px, transparent 1px);
+  background-size: 6px 6px;
+  background-position: 0 0, 3px 3px;
+}
+
+/* Illuminated warm glass dial glow */
+.dial-glass-lit {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(251, 191, 36, 0.18) 0%, rgba(217, 119, 6, 0.07) 55%, rgba(12, 10, 8, 0.96) 100%),
+    linear-gradient(180deg, #1b150e 0%, #100d09 100%);
+  box-shadow:
+    inset 0 2px 14px rgba(0, 0, 0, 0.9),
+    inset 0 0 36px rgba(245, 158, 11, 0.14),
+    0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.dial-glass-off {
+  background: linear-gradient(180deg, #14110e 0%, #0b0907 100%);
+  box-shadow:
+    inset 0 2px 14px rgba(0, 0, 0, 0.95),
+    0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Custom subtle scrollbar for station list */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: #171310;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #3a322b;
+  border-radius: 3px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #52473d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
